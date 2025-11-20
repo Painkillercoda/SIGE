@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Core/Core.csproj" />
+  <Project Path="SIGE/SIGE.csproj" />
+  <Project Path="SIGE_Database/SIGE_Database.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
